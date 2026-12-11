@@ -518,6 +518,51 @@ def payload_ratio_sweep(
     return pd.DataFrame(rows)
 
 
+# Closed-form fit of the payload-ratio bound, PF(payload, reach), regressed on a
+# dense payload_ratio_sweep() grid so the equation tracks the actuator data.
+#   power:   ln PF = c0 + c1·ln m + c2·ln L                       → PF = A·m^b / L^c
+#   logquad: ln PF = c0 + c1·ln m + c2·ln L + c3·(ln L)² + c4·ln m·ln L
+EQUATION_PAYLOADS = tuple(np.geomspace(1.0, 20.0, 13))
+EQUATION_REACHES = tuple(np.round(np.linspace(0.25, 3.5, 27), 3))
+
+
+def _equation_features(payload_kg, reach_m, form: str) -> np.ndarray:
+    lm, lr = np.log(np.asarray(payload_kg, float)), np.log(np.asarray(reach_m, float))
+    lm, lr = np.broadcast_arrays(lm, lr)
+    cols = [np.ones_like(lm), lm, lr]
+    if form == "logquad":
+        cols += [lr**2, lm * lr]
+    return np.stack(cols, axis=-1)
+
+
+@lru_cache(maxsize=None)
+def fit_payload_ratio_equation(form: str = "power", template_repr: str | None = None) -> dict:
+    """Regress the 6-DOF pooled bound sweep. Returns coef plus fit error stats."""
+    sweep = payload_ratio_sweep(payloads=EQUATION_PAYLOADS, reaches=EQUATION_REACHES)
+    X = _equation_features(sweep["payload_kg"], sweep["reach_m"], form)
+    y = np.log(sweep["payload_ratio"].to_numpy())
+    coef = np.linalg.lstsq(X, y, rcond=None)[0]
+    err = np.exp(X @ coef) / sweep["payload_ratio"].to_numpy() - 1
+    return {"form": form, "coef": tuple(float(c) for c in coef),
+            "rms_pct": float(np.sqrt(np.mean(err**2)) * 100), "max_pct": float(np.abs(err).max() * 100),
+            "payload_range": (EQUATION_PAYLOADS[0], EQUATION_PAYLOADS[-1]),
+            "reach_range": (EQUATION_REACHES[0], EQUATION_REACHES[-1])}
+
+
+def payload_ratio_equation(payload_kg, reach_m, fit: dict | None = None):
+    """Best-case payload ratio from the closed-form fit (default: power law)."""
+    fit = fit or fit_payload_ratio_equation()
+    return np.exp(_equation_features(payload_kg, reach_m, fit["form"]) @ np.asarray(fit["coef"]))
+
+
+def equation_string(fit: dict) -> str:
+    c = fit["coef"]
+    if fit["form"] == "power":
+        return f"PF = {np.exp(c[0]):.3f} · m^{c[1]:.3f} · L^{c[2]:.3f}"
+    return (f"ln PF = {c[0]:.4f} {c[1]:+.4f}·ln m {c[2]:+.4f}·ln L "
+            f"{c[3]:+.4f}·(ln L)² {c[4]:+.4f}·ln m·ln L")
+
+
 def load_arm_catalog() -> pd.DataFrame:
     """Published arms with reach, payload and mass; adds Payload_Ratio."""
     path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "robot_arm_data.csv")

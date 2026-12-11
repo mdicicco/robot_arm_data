@@ -30,9 +30,9 @@ CR-7iA,FANUC,collaborative,6,7,0.717,53,0.02,48,
 CR-7iA/L,FANUC,collaborative,6,7,0.711,55,0.03,48,
 CR-14iA/L,FANUC,collaborative,6,14,0.911,55,0.01,,
 CR-15iA,FANUC,collaborative,6,15,1.441,255,0.02,,
-CRX-10iA,FANUC,collaborative,6,10,1.24,,,,
-CRX-10iA/L,FANUC,collaborative,6,10,1.42,40,0.04,44.64,standard bots website
-CRX-30iA,FANUC,collaborative,6,30,1.756,135,0.5,65,standard bots website
+CRX-10iA,FANUC,collaborative,6,10,1.24,40,0.04,55.875,"RBTX US list price (rbtx.com, 2026-12)"
+CRX-10iA/L,FANUC,collaborative,6,10,1.42,40,0.04,65.43,"standard bots website; RBTX US list price (rbtx.com, 2026-12) $65,430; previously stored $44,640"
+CRX-30iA,FANUC,collaborative,6,30,1.756,135,0.5,77.438,"standard bots website; RBTX US list price (rbtx.com, 2026-12) $77,438; previously stored $65,000; RBTX lists 1889 mm reach"
 P-Rob 2R-24,FP Robotics,collaborative,6,3,0.775,20,0.1,27.5,
 P-Rob 2R-48,FP Robotics,collaborative,6,3,0.775,20,0.1,,
 Emika,Franka,collaborative,7,3,0.859,18.5,0.1,12.1,10.5k eruos listed elsewhere
@@ -93,12 +93,12 @@ UR3,UR,collaborative,6,3,0.5,11,0.1,28,
 UR5,UR,collaborative,6,5,0.85,18.4,0.1,35,
 UR10,UR,collaborative,6,10,1.3,28.9,0.1,40,
 UR16,UR,collaborative,6,16,0.9,28.1,0.1,,not precise numbers since the UR16 is no longer for sale
-UR3e,UR,collaborative,6,3,0.5,11.2,0.03,,
+UR3e,UR,collaborative,6,3,0.5,11.2,0.03,33.011,"RBTX US list price (rbtx.com, 2026-12)"
 UR5e,UR,collaborative,6,5,0.85,20.6,0.05,,
 UR10e,UR,collaborative,6,10,1.3,33.5,0.05,47.2,standard bots website
-UR16e,UR,collaborative,6,16,0.9,33.1,0.05,,
-UR20,UR,collaborative,6,20,1.75,64,0.05,,
-UR30,UR,collaborative,6,30,1.3,63.5,0.1,65,standard bots website
+UR16e,UR,collaborative,6,16,0.9,33.1,0.05,51.979,"RBTX US list price (rbtx.com, 2026-12)"
+UR20,UR,collaborative,6,25,1.75,64,0.05,62.99,"payload re-rated to 25 kg (RBTX/UR current spec; launch rating 20 kg); RBTX US list price (rbtx.com, 2026-12)"
+UR30,UR,collaborative,6,35,1.3,63.5,0.1,61.415,"standard bots website; RBTX US list price (rbtx.com, 2026-12) $61,415; previously stored $65,000; payload re-rated to 35 kg (RBTX/UR current spec; launch rating 30 kg)"
 HC10,Yaskawa-Motoman,collaborative,6,10,1.2,47,0.1,48,
 HC10DT,Yaskawa-Motoman,collaborative,6,10,1.2,48,0.1,,
 HC20XP,Yaskawa-Motoman,collaborative,6,20,1.7,140,0.05,,
@@ -426,8 +426,8 @@ TV1000,TM Robotics,industrial,6,5,1,48,0.03,,
 TV1000H,TM Robotics,industrial,6,10,1,47,0.04,,
 duAro2,Kawasaki,industrial,4,3,0.785,50,0.05,16.5,listed price and mass was for dual arm system so both were divided in half
 Dorna Arm,Dorna Robotics,hobby,5,1.1,0.4971,5.4,0.025,1.5,dorna.ai
-ReBel,igus,collaborative,6,2,0.665,8,1,5.500,igus website had price (with controller) in euro but was removed
-ReBel,igus,collaborative,4,3,0.495,7,1,4.500,igus website had price for 6dof but this 4dof is estimate
+ReBel,igus,collaborative,6,2,0.665,8,1,7.499,"igus website had price (with controller) in euro but was removed; RBTX US list price (rbtx.com, 2026-12) $7,499; previously stored $5,500"
+ReBel,igus,collaborative,4,3,0.495,7,1,5.269,"igus website had price for 6dof but this 4dof is estimate; RBTX US list price (rbtx.com, 2026-12) $5,269; previously stored $4,500; RBTX lists 543 mm reach"
 Rizon 4,Flexiv,collaborative,7,4,0.955,20,0.05,,
 Rizon 4s,Flexiv,collaborative,7,3.5,0.99,21,0.05,,
 Rizon 10,Flexiv,collaborative,7,10,0.991,38,0.05,37.996,ebay listing
@@ -435,7 +435,7 @@ CR3,DOBOT,collaborative,6,3,0.795,16.5,0.02,19.990,trossen robotics webpage
 CR5,DOBOT,collaborative,6,5,1.096,23,0.02,22.990,trossen robotics webpage
 CR10,DOBOT,collaborative,6,10,1.525,38,0.02,31.990,trossen robotics webpage
 CR16,DOBOT,collaborative,6,16,1.223,37,0.02,34.990,trossen robotics webpage
-MG400,DOBOT,hobby,4,0.5,0.44,8,0.05,2.699,trossen robotics webpage
+MG400,DOBOT,hobby,4,0.5,0.44,8,0.05,3.78,"trossen robotics webpage; RBTX US list price (rbtx.com, 2026-12) $3,780; previously stored $2,699; RBTX lists 0.75 kg payload"
 ViperX Aloha,trossen,hobby,6,0.75,0.75,4.75,1,6.5,new trossen AI website
 ViperX 300 6DOF,Interbotix,hobby,6,0.75,0.75,4.1 ,1,5.19595,trossen robotics webpage
 ViperX 300,Interbotix,hobby,5,0.75,0.75,3.6,1,4.69595,trossen robotics webpage
@@ -466,7 +466,7 @@ SCR3,Siasun,collaborative,7,3,0.6,18.6,0.02,20,alibaba listing
 SCR5,Siasun,collaborative,7,5,0.8,33.8,0.02,30,alibaba listing
 TCRp5,Siasun,collaborative,6,0.5,0.3,5,0.05,,
 TCR1,Siasun,collaborative,6,1,0.5,6.8,0.05,,
-Astorino,Kawasaki,hobby,6,1,0.578,12,0.2,8.2,botland.store webpage
+Astorino,Kawasaki,hobby,6,1,0.578,12,0.2,9.099,"botland.store webpage; RBTX US list price (rbtx.com, 2026-12) $9,099; previously stored $8,200"
 Piper,Agile X,collaborative,6,1.5,0.62675,4.2,0.1,2.5,
 DynaArm,Duatic,collaborative,6,6,0.99,9.2,1,,duatic.com 6 kg continuous / 12 kg for 10s; 9.2 kg; 0.990 m; IP66 QDD; flyer repeatability <1 mm; quote-only no public list (16 units sold by Feb 2026)
 BRTIRXZ0805A,Borunte,collaborative,6,5,0.93,28,0.05,6.895,
@@ -486,12 +486,12 @@ BRTIRUS0401A,Borunte,industrial,6,1,0.465,21,0.06,4.137,
 RO1,Standard Bots,collaborative,6,18,1.3,32.5,0.025,37,company website
 Thor,Standard Bots,collaborative,6,30,2.0,79,0.025,49.5,company website
 Spark,Standard Bots,collaborative,6,7,0.9,21,0.025,29.5,company website
-FR3,Fairino,collaborative,6,3,0.622,15,0.02,3.488,Alibaba Fairino store $3488 MOQ 1; ±0.02 mm; IP54
-FR5,Fairino,collaborative,6,5,0.922,22,0.02,3.588,Alibaba Fairino store $3588 MOQ 1; ±0.02 mm; IP54
-FR10,Fairino,collaborative,6,10,1.4,40,0.05,8.888,Alibaba Fairino store $8888 MOQ 1; ±0.05 mm; IP54
-FR16,Fairino,collaborative,6,16,1.034,40,0.03,8.888,Alibaba Fairino store $8888 MOQ 1; ±0.03 mm; IP54
-FR20,Fairino,collaborative,6,20,1.854,85,0.1,15.499,Fairino.us $15499; catalog ±0.1 mm ~85 kg
-FR30,Fairino,collaborative,6,30,1.403,85,0.1,18.199,Fairino.us $18199; catalog 30 kg / 1403 mm / ~85 kg / ±0.1 mm
+FR3,Fairino,collaborative,6,3,0.622,15,0.02,7.999,"Alibaba Fairino store $3488 MOQ 1; ±0.02 mm; IP54; RBTX US list price (rbtx.com, 2026-12) $7,999; previously stored $3,488"
+FR5,Fairino,collaborative,6,5,0.922,22,0.02,8.699,"Alibaba Fairino store $3588 MOQ 1; ±0.02 mm; IP54; RBTX US list price (rbtx.com, 2026-12) $8,699; previously stored $3,588"
+FR10,Fairino,collaborative,6,10,1.4,40,0.05,11.599,"Alibaba Fairino store $8888 MOQ 1; ±0.05 mm; IP54; RBTX US list price (rbtx.com, 2026-12) $11,599; previously stored $8,888"
+FR16,Fairino,collaborative,6,16,1.034,40,0.03,11.599,"Alibaba Fairino store $8888 MOQ 1; ±0.03 mm; IP54; RBTX US list price (rbtx.com, 2026-12) $11,599; previously stored $8,888"
+FR20,Fairino,collaborative,6,20,1.854,85,0.1,16.499,"Fairino.us $15499; catalog ±0.1 mm ~85 kg; RBTX US list price (rbtx.com, 2026-12) $16,499; previously stored $15,499"
+FR30,Fairino,collaborative,6,30,1.403,85,0.1,16.499,"Fairino.us $18199; catalog 30 kg / 1403 mm / ~85 kg / ±0.1 mm; RBTX US list price (rbtx.com, 2026-12) $16,499; previously stored $18,199"
 I3,AUBO,collaborative,6,3,0.625,16,0.02,14.467,zhongpingtech $14467; official 3 kg / 625 mm / 16 kg / ±0.02 mm
 I10,AUBO,collaborative,6,10,1.35,39.2,0.03,23.1,Unchained Robotics €21000 excl VAT (~$23.1k at 1.10 USD/EUR); Alibaba FOB listings also ~$8k
 I16,AUBO,collaborative,6,16,0.9675,38.9,0.03,23.1,Unchained Robotics €21000 excl VAT (~$23.1k at 1.10 USD/EUR)
@@ -508,10 +508,10 @@ CS612,Elite Robots,collaborative,6,12,1.304,34,0.05,31.4,MachineToolProducts $31
 CS620,Elite Robots,collaborative,6,20,1.8,60,0.1,41.4,MachineToolProducts $41400; official IP65
 Nova 2,DOBOT,collaborative,6,2,0.625,11,0.05,4.619,dobot.nu from €4199 excl VAT (~$4.62k at 1.10 USD/EUR)
 Nova 5,DOBOT,collaborative,6,5,0.85,14,0.05,4.894,dobot.nu from €4449 excl VAT (~$4.89k at 1.10 USD/EUR)
-CR20A,DOBOT,collaborative,6,20,1.7,73,0.05,28.489,dobot.nu / Unchained from €25899 excl VAT (~$28.5k at 1.10 USD/EUR)
+CR20A,DOBOT,collaborative,6,20,1.7,73,0.05,39.34,"dobot.nu / Unchained from €25899 excl VAT (~$28.5k at 1.10 USD/EUR); RBTX US list price (rbtx.com, 2026-12) $39,340; previously stored $28,489"
 myCobot 280,Elephant Robotics,hobby,6,0.25,0.28,0.85,0.5,0.599,Elephant shop Arduino $599; Pi $799; Jetson $849; ±0.5 mm
 ECR5,Estun,collaborative,6,5,0.8,17,0.02,18.0,MegaRobotics $18000 listing
-UR15,UR,collaborative,6,17.5,1.3,40.7,0.05,33.0,China reseller $33000-39500; 1300 mm / 40.7 kg / ±0.05 mm
+UR15,UR,collaborative,6,17.5,1.3,40.7,0.05,65.118,"China reseller $33000-39500; 1300 mm / 40.7 kg / ±0.05 mm; RBTX US list price (rbtx.com, 2026-12) $65,118; previously stored $33,000; RBTX lists 15 kg payload"
 OpenArm V1.1,Enactic,research,7,4.1,0.633,5.5,1.0,2.7,docs.openarm.dev; WowRobo dual-arm kit $5400 so cost halved per arm; 7DOF; nominal payload 4.1kg (peak 6.0kg); ±1.0 mm repeatability estimated
 OpenArm 2.0,Enactic,research,7,4.1,0.606,5.5,1.0,3.25,docs.openarm.dev / purchase; WowRobo dual-arm kit $6500 so cost halved per arm; 7DOF; nominal payload 4.1kg (peak 6.0kg); reach 606 mm; ±1.0 mm repeatability estimated
 OpenARM 2.0 (Anvil),Anvil Robotics,research,7,4.1,0.606,5.5,1.0,2.8,"shop.anvil.bot/products/openarm-v2-0: fully assembled bimanual robot $5600 so cost halved per arm (same convention as Enactic OpenArm rows); Anvil-modified OpenArm 2.0 (docs.anvil.bot/introduction/openarm-2.0): J6/J7 wrist joints swapped for larger flexion/extension range, wider radial/ulnar range, hard-case cables + harness; gripper/cameras/devbox sold separately; payload/reach/weight/repeatability copied from Enactic OpenArm 2.0 row (not published by Anvil)"
@@ -578,8 +578,8 @@ xMate CR20-17,ROKAE,collaborative,5,17,2.047,71,0.05,,ROKAE xMate CR20-17/2.0C-5
 KIMA,Kinova,research,7,3,0.75,12.6,0.1,,Kinova medical OEM arm (May/June 2026 launch); 7-DOF; payload 3 kg; reach 750 mm (total length 1200 mm); mass 12.6 kg; repeatability <0.1 mm; accuracy <1 mm; controller-less EtherCAT; IEC 60601-1 / IEC 62304 Class C; kinovarobotics.com/medical/kima-robotic-arm
 OpenPyRo-A1,OpenPyRo-A1 authors,research,7,5,,,0.2,7,"one arm of the OpenPyRo-A1 open Python low-cost bimanual torso (IEEE Xplore 11260951; openpyro-a1.github.io); 7-DOF + 1-DOF parallel gripper (Damiao DM-J4310); 5 kg per arm; ±0.2 mm repeatability; ~$14k whole robot so cost halved per arm (same convention as OpenArm); eyoubot ph-series joint motors (ph20b shoulder, ph17b/ph14b/ph11b distal - BOM mapping inconsistent); CNC aluminium + 3D-printed; Reach_m and Weight_kg TODO - pull from published URDF/STEP"
 Blue,UC Berkeley (Berkeley Open Arms),research,7,2,,,4,3.328,"Gealy et al. 2019 'Quasi-Direct Drive for Low-Cost Compliant Robotic Manipulation' (arXiv 1904.03815; berkeleyopenarms.github.io): 7-DOF QDD arm with iFlight outrunner gimbal motors + timing-belt 2-DOF differential modules and 3D-printed shells; >2 kg at arm's length; return-to-home within 4 mm radius (avg 2.6 mm); 7.5 Hz position bandwidth; BoM $3328 per arm in a 7-unit in-house run (target <$5000 at >1500 units); Reach_m and Weight_kg TODO - in the paper's Table I (image, not extractable)"
-CRX-5iA,FANUC,collaborative,6,5,0.994,25,0.03,,FANUC datasheet via Sky Team Labs / Unchained; ISO 9283 ±0.03 mm; 25 kg
-CRX-20iA/L,FANUC,collaborative,6,20,1.418,41,0.04,,FANUC CRX-20iA/L; 41 kg (Addoobot; QVIRO 40 kg); ±0.04 mm
+CRX-5iA,FANUC,collaborative,6,5,0.994,25,0.03,48,"FANUC datasheet via Sky Team Labs / Unchained; ISO 9283 ±0.03 mm; 25 kg; RBTX US list price (rbtx.com, 2026-12)"
+CRX-20iA/L,FANUC,collaborative,6,20,1.418,41,0.04,76.17,"FANUC CRX-20iA/L; 41 kg (Addoobot; QVIRO 40 kg); ±0.04 mm; RBTX US list price (rbtx.com, 2026-12)"
 CRX-25iA,FANUC,collaborative,6,25,1.889,135,0.04,,FANUC CRX-25iA: 25 kg at full 1889 mm reach (30 kg rating at reduced reach per Unchained); 135 kg per Unchained - same large frame as CRX-30iA (135 kg); QVIRO lists 40 kg (likely error); ±0.04 mm (QVIRO) / 0.05 (Unchained)
 A0509,Doosan Robotics,collaborative,6,5,0.9,21,0.03,,doosanrobotics.com A-series: 5 kg / 900 mm / ±0.03 mm; 21 kg (Unchained Robotics)
 A0912,Doosan Robotics,collaborative,6,9,1.2,31,0.05,,doosanrobotics.com A-series: 9 kg / 1200 mm / ±0.05 mm; 31 kg (HESCO)
@@ -593,25 +593,25 @@ TM25S,Techman,collaborative,6,25,1.902,82.1,0.03,,tm-robot.com TM25S official: 2
 HC10DTP,Yaskawa-Motoman,collaborative,6,10,1.379,58,0.05,,Yaskawa HC10DTP launch info: 10 kg / 1379 mm max (1200 effective) / ±0.05 mm; 58 kg (Unchained)
 HC20DTP,Yaskawa-Motoman,collaborative,6,20,1.7,140,0.05,,Yaskawa HC20DTP: 20 kg / 1700 mm effective (1900 max) / ±0.05 mm; 140 kg (Unchained) - same frame as HC20XP (140 kg)
 HC30PL,Yaskawa-Motoman,collaborative,6,30,1.7,,0.05,,motoman.com HC30PL palletizing cobot: 30 kg / 1700 mm horizontal (yaskawa-global lists 1600) / ±0.05 mm (reseller); weight not found
-CL103N,Kawasaki,collaborative,6,3,0.59,,0.02,,Kawasaki CL series (built on NEURA platform): 3 kg / 590 mm / ±0.02 mm; weight not published
-CL105N,Kawasaki,collaborative,6,5,0.8,,0.02,,Kawasaki CL series: 5 kg / 800 mm / ±0.02 mm; weight not published
-CL108N,Kawasaki,collaborative,6,8,1.3,,0.02,,kawasakirobotics.com CL108N: 8 kg / 1300 mm / ±0.02 mm; weight not published
-CL110N,Kawasaki,collaborative,6,10,1.0,,0.02,,Kawasaki CL series: 10 kg / 1000 mm / ±0.02 mm; weight not published
+CL103N,Kawasaki,collaborative,6,3,0.59,18,0.02,31,"Kawasaki CL series (built on NEURA platform): 3 kg / 590 mm / ±0.02 mm; weight not published; RBTX US list price (rbtx.com, 2026-12)"
+CL105N,Kawasaki,collaborative,6,5,0.8,26,0.02,35.1,"Kawasaki CL series: 5 kg / 800 mm / ±0.02 mm; weight not published; RBTX US list price (rbtx.com, 2026-12)"
+CL108N,Kawasaki,collaborative,6,8,1.3,48,0.02,45.6,"kawasakirobotics.com CL108N: 8 kg / 1300 mm / ±0.02 mm; weight not published; RBTX US list price (rbtx.com, 2026-12)"
+CL110N,Kawasaki,collaborative,6,10,1.0,45,0.02,47.7,"Kawasaki CL series: 10 kg / 1000 mm / ±0.02 mm; weight not published; RBTX US list price (rbtx.com, 2026-12)"
 Elfin 15,Han's Robot,collaborative,6,15,1.3,60,0.05,,hanslaser.net Elfin E15: 15 kg / 1300 mm / 60 kg / ±0.05 mm (distributor lists 55 kg / ±0.1 mm); no Elfin 12 or 20 exists
 CS625,Elite Robots,collaborative,6,25,1.5,58,0.08,,eliterobots.com CS625: 25 kg / 1500 mm / ±0.08 mm / 58 kg
 CS630,Elite Robots,collaborative,6,30,1.3,58,0.05,,eliterobots.com CS630: 30 kg / 1300 mm / ±0.05 mm / ~58 kg; IP68
-PoWa 10 (CRB 1910),ABB,collaborative,6,11,1.52,42,0.03,,ABB PoWa (Apr 2026) CRB 1910: up to 11 kg / 1.52 m wrist (1.67 m flange) / 42 kg (retailer); family repeatability down to 0.03 mm
-PoWa 13 (CRB 1910),ABB,collaborative,6,14,1.34,,0.03,,ABB PoWa CRB 1910: up to 14 kg (ABB main page 13 kg) / 1.34 m wrist; weight not found
-PoWa 16 (CRB 1920),ABB,collaborative,6,16,1.96,63,0.03,,ABB PoWa CRB 1920: 16 kg / 1.96 m wrist (2.10 m flange) / 63 kg (retailer)
-PoWa 20 (CRB 1920),ABB,collaborative,6,20,1.67,,0.03,,ABB PoWa CRB 1920: 20 kg / 1.67 m wrist; weight not found
-PoWa 30 (CRB 1920),ABB,collaborative,6,30,1.35,,0.03,,ABB PoWa CRB 1920: 30 kg / 1.35 m wrist (1.50 m flange); weight not found; PoWa 7 also exists (specs not found)
-UR7e,UR,collaborative,6,7.5,0.85,20.7,,,universal-robots.com UR7e manual: 7.5 kg / 850 mm / 20.7 kg
-UR8 Long,UR,collaborative,6,8,1.75,44.7,,,UR Series page: 8 kg (10 kg extended on CB5) / 1750 mm / 44.7 kg
+PoWa 10 (CRB 1910),ABB,collaborative,6,11,1.52,42,0.03,39,"ABB PoWa (Apr 2026) CRB 1910: up to 11 kg / 1.52 m wrist (1.67 m flange) / 42 kg (retailer); family repeatability down to 0.03 mm; RBTX lists 10 kg payload; RBTX lists 1670 mm reach; RBTX US list price (rbtx.com, 2026-12)"
+PoWa 13 (CRB 1910),ABB,collaborative,6,14,1.34,41,0.03,39.75,"ABB PoWa CRB 1910: up to 14 kg (ABB main page 13 kg) / 1.34 m wrist; weight not found; RBTX lists 13 kg payload; RBTX lists 1490 mm reach; RBTX US list price (rbtx.com, 2026-12)"
+PoWa 16 (CRB 1920),ABB,collaborative,6,16,1.96,63,0.03,50.625,"ABB PoWa CRB 1920: 16 kg / 1.96 m wrist (2.10 m flange) / 63 kg (retailer); RBTX lists 2100 mm reach; RBTX US list price (rbtx.com, 2026-12)"
+PoWa 20 (CRB 1920),ABB,collaborative,6,20,1.67,63,0.03,50.625,"ABB PoWa CRB 1920: 20 kg / 1.67 m wrist; weight not found; RBTX lists 1820 mm reach; RBTX US list price (rbtx.com, 2026-12)"
+PoWa 30 (CRB 1920),ABB,collaborative,6,30,1.35,61,0.03,50.625,"ABB PoWa CRB 1920: 30 kg / 1.35 m wrist (1.50 m flange); weight not found; PoWa 7 also exists (specs not found); RBTX lists 1520 mm reach; RBTX US list price (rbtx.com, 2026-12)"
+UR7e,UR,collaborative,6,7.5,0.85,20.7,0.03,38.363,"universal-robots.com UR7e manual: 7.5 kg / 850 mm / 20.7 kg; RBTX US list price (rbtx.com, 2026-12)"
+UR8 Long,UR,collaborative,6,8,1.75,44.7,0.08,65.517,"UR Series page: 8 kg (10 kg extended on CB5) / 1750 mm / 44.7 kg; RBTX US list price (rbtx.com, 2026-12)"
 UR18,UR,collaborative,6,18,0.95,39.2,,,universal-robots.com UR18 official: 18 kg / 950 mm / 39.2 kg (one aggregator says 1300 mm)
 MiniCobo,JAKA,collaborative,6,1,0.58,9.4,,,"jaka.com MiniCobo: 1 kg / 580 mm / 9.4 kg incl. cables; Zu50 (50 kg / 2100 mm, CIIF 2026) not added - specs unpublished"
 I7,AUBO,collaborative,6,7,0.7865,23.2,0.02,,AUBO-i7: 7 kg / 786.5 mm working radius / 23.2 kg / ±0.02 mm (Knox Labs; AUBO page lists 1150 mm / 32 kg / ±0.03 - older rating?)
 I12,AUBO,collaborative,6,12,1.25,40,0.03,,AUBO-i12: 12 kg / 1250 mm / ~40 kg / ±0.03 mm
-CR7,DOBOT,collaborative,6,7,0.8,24.5,0.02,,Dobot CR7: 7 kg / 800 mm working radius (990 mm max) / 24.5 kg / ±0.02 mm
+CR7,DOBOT,collaborative,6,7,0.8,24.5,0.02,24.58,"Dobot CR7: 7 kg / 800 mm working radius (990 mm max) / 24.5 kg / ±0.02 mm; RBTX US list price (rbtx.com, 2026-12)"
 RB3-1200,Rainbow Robotics,collaborative,6,3,1.2,22.4,0.05,,rainbow-robotics.com RB3-1200 official: 3 kg / 1200 mm / 22.4 kg / ±0.05 mm
 RB5-850,Rainbow Robotics,collaborative,6,5,0.928,22,0.05,,Rainbow RB5-850: 5 kg / 927.7 mm / 22 kg (QVIRO; N-series 20.3) / ±0.05 mm
 RB10-1300,Rainbow Robotics,collaborative,6,10,1.3,37.1,,,Rainbow RB10-1300: 10 kg / 1300 mm / 37.1 kg (QVIRO; Rainbow N-series page 22.2 kg - conflict)
@@ -623,3 +623,26 @@ COBOTTA PRO 900,Denso,collaborative,6,6,0.908,29,0.03,,densorobotics.com: 6 kg /
 COBOTTA PRO 1300,Denso,collaborative,6,12,1.303,41,0.04,,densorobotics.com: 12 kg / 1303 mm arm length (1463 mm max reach) / ~41 kg / ±0.04 mm
 MELFA ASSISTA RV-5AS-D,Mitsubishi,collaborative,6,5,0.91,32,0.03,,Mitsubishi Electric eShop: 5 kg (5.5 max) / 910 mm / 32 kg / ±0.03 mm
 A1,Galaxea,research,6,2,0.7,6,1,,docs.galaxea-ai.com A1 hardware guide: 6-DOF / 2 kg rated (3.5-5 kg max) / 700 mm / 6 kg / 1 mm repeatability; used on Galaxea R1 humanoid
+CR3A,DOBOT,collaborative,6,3,0.62,16.5,0.02,22.12,"CRA series (distinct from original CR3); specs + price from RBTX marketplace (rbtx.com, 2026-12)"
+CR5A,DOBOT,collaborative,6,5,0.9,25.5,0.02,23.35,"CRA series; specs + price from RBTX marketplace (rbtx.com, 2026-12)"
+CR10A,DOBOT,collaborative,6,10,1.3,40,0.03,31.96,"CRA series; specs + price from RBTX marketplace (rbtx.com, 2026-12)"
+CR12A,DOBOT,collaborative,6,12,1.2,39.5,0.03,33.19,"CRA series; specs + price from RBTX marketplace (rbtx.com, 2026-12)"
+CR16A,DOBOT,collaborative,6,16,1,38,0.03,34.42,"CRA series; specs + price from RBTX marketplace (rbtx.com, 2026-12)"
+CR30H,DOBOT,collaborative,6,30,1.8,100,0.05,51,"listed as ""CR30H Series""; specs + price from RBTX marketplace (rbtx.com, 2026-12)"
+CR30A,DOBOT,collaborative,6,30,1.3,70,0.05,,"price on request; specs + price from RBTX marketplace (rbtx.com, 2026-12)"
+CR6AL,DOBOT,collaborative,6,6,1.8,41.5,0.05,,"long-reach CRA variant; price on request; specs + price from RBTX marketplace (rbtx.com, 2026-12)"
+CR16AL,DOBOT,collaborative,6,16,1.3,40,0.04,,"long-reach CRA variant; price on request; specs + price from RBTX marketplace (rbtx.com, 2026-12)"
+Pulsa 12,DOBOT,industrial,6,12,1.45,125,0.03,,"new 2026 line; 125 kg weight per RBTX keyfacts (unusually heavy for 12 kg - verify); IP67; price on request; specs + price from RBTX marketplace (rbtx.com, 2026-12)"
+UR12e,UR,collaborative,6,12.5,1.3,33.5,0.05,53.604,"successor/re-rating of UR10e (12.5 kg); specs + price from RBTX marketplace (rbtx.com, 2026-12)"
+VT6-A901S,Epson,industrial,6,6,0.92,40,0.1,16.055,"VT6L ProSix, controller-integrated; DC variant VT6-A901S-DC $17,265; specs + price from RBTX marketplace (rbtx.com, 2026-12)"
+Robolink DP 5DOF,igus,industrial,5,3,0.79,22.4,1,11.231,"low-cost plastic-gear arm; splash-water version $12,986 (2 kg); specs + price from RBTX marketplace (rbtx.com, 2026-12)"
+Robolink DP 4DOF,igus,industrial,4,3,0.62,21.4,1,8.673,"low-cost plastic-gear arm; specs + price from RBTX marketplace (rbtx.com, 2026-12)"
+Robolink 4DOF integrated controller,igus,industrial,4,1,0.51,,0.5,7.059,"small version RL-DCi-4S; weight not listed; specs + price from RBTX marketplace (rbtx.com, 2026-12)"
+ReBeL KID,igus,hobby,5,0.5,0.313,4,1,5.549,"education version; specs + price from RBTX marketplace (rbtx.com, 2026-12)"
+ReBel,igus,collaborative,5,2.5,0.606,7.2,1,6.099,"5-DOF version; specs + price from RBTX marketplace (rbtx.com, 2026-12)"
+igus toy robot,igus,hobby,6,0.1,0.33,1.8,3,2.693,"toy/education arm; specs + price from RBTX marketplace (rbtx.com, 2026-12)"
+FR3-WML,Fairino,collaborative,6,3,0.922,11,0.05,7.499,"lightweight FR3 variant (922 mm); specs + price from RBTX marketplace (rbtx.com, 2026-12)"
+FR3-WMS,Fairino,collaborative,6,3,0.622,10.5,0.02,7.499,"lightweight FR3 variant (622 mm); specs + price from RBTX marketplace (rbtx.com, 2026-12)"
+FR5-WML,Fairino,collaborative,6,5,1.9,45,0.01,12.999,"long-reach FR5 variant; specs + price from RBTX marketplace (rbtx.com, 2026-12)"
+YARO-1105,YardStick Robotics,industrial,6,5,1.1,28,0.1,52.5,"hygienic IP67/IP69 arm; specs + price from RBTX marketplace (rbtx.com, 2026-12)"
+YARO-0808,YardStick Robotics,industrial,6,8,0.8,27,0.1,,"hygienic IP67/IP69 arm; RBTX title says 8 kg but keyfacts say 5 kg - 8 stored per model name; price on request; specs + price from RBTX marketplace (rbtx.com, 2026-12)"

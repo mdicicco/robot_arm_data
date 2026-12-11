@@ -54,10 +54,10 @@ A human arm is ~5 % of body mass. **1X NEO (5 kg/arm on a 30 kg body), Kepler K2
 
 ![Humanoid vs arm payload scaling](humanoid_vs_arm_payload_scaling.png)
 
-**`humanoid_vs_arm_payload_scaling.png`** plots payload factor against own mass (log-log) for 605 arms and 39 humanoids:
+**`humanoid_vs_arm_payload_scaling.png`** plots payload factor against own mass (log-log) for 635 arms and 40 humanoids:
 
-- **Arms:** payload factor falls slowly with size (PF ∝ mass^−0.14, weak).
-- **Comparable humanoids:** **median 0.30 (IQR 0.21–0.35)** across 23–101 kg, right at the adult-human ~0.32, with no trend (PF ∝ mass^−0.03, R² 0.00). The two smallest whole-body points pull in opposite directions: **Fauna Sprout** (22.7 kg, 2 kg carry, PF 0.09) and **1X NEO** (30 kg, 25 kg whole-body carry, PF 0.83). Fauna's 2 kg comes from aggregator sites, not the company page, and isn't labelled whole-robot vs per-arm. If it is per-arm, it belongs with the excluded single-arm ratings below.
+- **Arms:** payload factor falls slowly with size (PF ∝ mass^−0.16, weak).
+- **Comparable humanoids:** **median 0.26 (IQR 0.16–0.34)** across 23–101 kg, a little below the adult-human ~0.32, with no real trend (PF ∝ mass^−0.17, R² 0.01). The two smallest whole-body points pull in opposite directions: **Fauna Sprout** (22.7 kg, 2 kg carry, PF 0.09) and **1X NEO** (30 kg, 25 kg whole-body carry, PF 0.83). Fauna's 2 kg comes from aggregator sites, not the company page, and isn't labelled whole-robot vs per-arm. If it is per-arm, it belongs with the excluded single-arm ratings below.
 - **Excluded from the fit (hollow):** Unitree G1 / G1 EDU / R1, whose "payload" is a single-arm rating, and Fourier GR-1, whose 40 kg is 6.7× its two-arm rating. With them in, the humanoid fit shows a spurious PF ∝ mass^+1.2.
 - **Not like-for-like:** humanoid carry is whole-body and close to the body, while arm payload is at full reach.
 
@@ -105,8 +105,8 @@ The figures above use only `HM` and set the rest to 1, so the NIOSH curve is a b
 
 Compares **serial robot-arm design space** to **human** and **humanoid** arm references on the same axes (reach vs payload factor):
 
-- **Type convex hulls** from every arm with mass, payload, and reach (~600 rows)
-- **Dots** for every arm with payload in the humanoid range (**1–7.5 kg**), priced or not. They're coloured by robot type, all the same size, with no price or repeatability weighting (242 of ~600 arms).
+- **Type convex hulls** from every arm with mass, payload, and reach (~635 rows)
+- **Dots** for every arm with payload in the humanoid range (**1–7.5 kg**), priced or not. They're coloured by robot type, all the same size, with no price or repeatability weighting (255 of ~635 arms).
 - **Human** references (yellow ★) and **humanoid** arm estimates (orange ▲)
 - Landmark labels: **LWR III (1:1)**, **Mico 4** (research), collaborative max, **myCobot 280**
 - **Cyan band**: the actuator-only payload-ratio bound from `arm_mass_model.py` (no structure). It uses the pooled `all` gearbox + motor fits, SF 1.0, and yaw/roll joints at 50 %, for a 7-DOF arm. The band spans the humanoid payload range (**1–7.5 kg** per arm at full reach, after the derates below).

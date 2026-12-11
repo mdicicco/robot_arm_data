@@ -12,8 +12,8 @@ This dataset contains specifications for hundreds of robot arms across 4 categor
 
 - **Reach vs Payload Factor** — Payload factor is `payload / robot mass`. Higher values indicate more efficient designs that can lift more relative to their own weight.
 - **Color by Type** — Collaborative (green), industrial (red), hobby (blue), research (purple).
-- **Convex Hulls** — Shaded regions use **every** arm in that type with mass, payload, and reach (~600 rows). Price is **not** required for hull membership.
-- **Dots** — Placed only when **price and repeatability** are both known (~160 rows). Circle size is the value metric `1 / (repeatability × price)` (larger = better value). Legend counts are `priced-dots / hull-members`.
+- **Convex Hulls** — Shaded regions use **every** arm in that type with mass, payload, and reach (~635 rows). Price is **not** required for hull membership.
+- **Dots** — Placed only when **price and repeatability** are both known (~195 rows). Circle size is the value metric `1 / (repeatability × price)` (larger = better value). Legend counts are `priced-dots / hull-members`.
 
 ### High payload-efficiency box (`robot_arm_high_pf.png`)
 
@@ -159,6 +159,23 @@ The curves use the **`all`** gearbox and motor option, which is a pooled fit ove
 Each curve has its own colour. Published arms are coloured by the curve whose payload is nearest theirs, using log-midpoint bands (0.71–1.4, 1.4–3.2, 3.2–7.1, 7.1–14 and 14–28 kg), so each dot can be compared against its own line. Arms outside 0.71–28 kg are gray, and marker shape shows arm type. In the GUI, the **Highlight payload band** buttons (all / 1 / 2 / 5 / 10 / 20 kg) bring one curve and its arms to the front, fade the rest, and count how many arms in that group fall below or above the line.
 
 The ratio rises with payload because actuator mass grows like torque^0.7–0.75, which is sub-linear. For a single design, pick a specific gearbox and motor (`--gearbox harmonic --motor frameless`, or the GUI buttons). The bound curves stay on `all`. For comparison, at 0.85 m / 5 kg, `all` + `all` gives 3.9 kg of actuators, harmonic + frameless 5.0 kg, and planetary + frameless 2.9 kg.
+
+#### Closed-form equation
+
+![Payload ratio equation](robot_arm_payload_ratio_equation.png)
+
+A power law regressed on the 6-DOF `all` bound sweep (1–20 kg, 0.25–3.5 m) reproduces the curves to **2.1 % rms** (max 9 %, at 20 kg / 0.25 m):
+
+```
+PF ≈ 0.692 · m^0.288 · L^-0.845          m = payload (kg), L = reach (m)
+```
+
+Doubling reach costs ~44 % of the payload ratio; doubling payload gains ~22 %. A log-quadratic form (`--form logquad`, coefficients printed by the script) gets 0.5 % rms. The coefficients are refit from the sizing model each run (`fit_payload_ratio_equation()` / `payload_ratio_equation()` in `arm_mass_model.py`), so they follow any change to the actuator data.
+
+```bash
+pixi run pf-equation                                 # 1/2/5/10/20 kg curves + full-model check points
+pixi run python plot_payload_ratio_equation.py --payload 7.5          # any payload(s)
+```
 
 ```bash
 pixi run arm-mass                                    # 0.85 m / 5 kg example, validation + payload-ratio plots
